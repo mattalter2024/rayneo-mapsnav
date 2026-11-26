@@ -1,0 +1,14 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local machine SDK path
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

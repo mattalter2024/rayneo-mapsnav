@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF0A140F"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- RayNeo glasses frame silhouette -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,46 C18,40 23,36 29,36 L43,36 C49,36 52,41 54,44 C56,41 59,36 65,36 L79,36 C85,36 90,40 90,46 L90,56 C90,63 85,68 78,68 L66,68 C59,68 56,63 54,56 C52,63 49,68 42,68 L30,68 C23,68 18,63 18,56 Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FF00E676"
+        android:strokeLineJoin="round" />
+    <!-- Turn-right navigation arrow inside left lens -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,61 L31,49 L43,49 M38,44 L43,49 L38,54"
+        android:strokeWidth="3.8"
+        android:strokeColor="#FF39FF88"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Distance + route bars inside right lens -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64,47 L80,47 M64,56 L74,56"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF39FF88"
+        android:strokeLineCap="round" />
+</vector>
